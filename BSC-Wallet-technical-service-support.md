@@ -7,4 +7,4 @@ mail: bscwalletdev@gmail.com
 or mention issue on git
 
 Screen capture:
-![](https://files.slack.com/files-pri/T021MRVSXHR-F02NCQ71VHA/group_33667.jpg)![](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/7b/7c/57/7b7c5719-8bce-e246-5da3-c9a66eddba75/d52bf3b1-cbea-4b15-817a-97d5afdc07e9_04.png/1242x2208bb.png)
+![](https://upload-images.jianshu.io/upload_images/2691162-0eaef78071939926.jpg)![](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/7b/7c/57/7b7c5719-8bce-e246-5da3-c9a66eddba75/d52bf3b1-cbea-4b15-817a-97d5afdc07e9_04.png/1242x2208bb.png)
