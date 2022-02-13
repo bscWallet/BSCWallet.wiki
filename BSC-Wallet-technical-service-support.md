@@ -3,7 +3,7 @@ The Smart Chain of Money Security (BSC) was launched in September 2020. After th
 
 BSC is the Ethernet virtual machine compatible block chain, and is the testing and frontier exploration of the top projects in the encryption asset industry. The launch of BSC will significantly improve the use efficiency and application scope of the coin safety chain and BNB. By introducing the Equity Authority Proof (PoSA) consensus mechanism, BSC creates and validates an ecosystem that allows nodes, token holders, developers and users to benefit from the block chain, enjoying higher performance and more room for innovation.
 
-mail: bscwalletdev@gmail.com
+mail: binancewalletdev@outlook.com
 or mention issue on git
 
 Screen capture:
