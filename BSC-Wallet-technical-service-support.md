@@ -1,3 +1,11 @@
+### Important reminder:
+### Important reminder:
+### Important reminder:
+
+### Users who installed before version v1.0.8, Due to the upgrade of security technology, if the transfer fails. You may need to try importing your wallet again. Sorry for the inconvenience.
+
+
+
 About us:
 The Smart Chain of Money Security (BSC) was launched in September 2020. After the launch, the Community of Smart Chain of Money Security decided to officially launch the wallet dedicated to Smart Chain of Money Security and the BSC Wallet was officially launched. At the same time, it cooperated with many encryption asset projects to help BSC build a more powerful block chain platform. BSC, as a block chain running in parallel with the coin safety chain, can not only create a token intelligent contract, but also introduce BNB, one of the world's top encryption assets, to form a pledge mining system.
 
